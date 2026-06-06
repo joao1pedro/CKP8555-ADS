@@ -1,0 +1,42 @@
+{
+  "run_id": "yolo26m_H.265_CRF_28_rep5_da2793cd",
+  "model_id": "yolo26m",
+  "display_name": "YOLO26-M",
+  "codec": "H.265",
+  "compression_mode": "CRF",
+  "configured_level": 28,
+  "weights": "/home/cidde/santiago/ads/weights/yolo26m_visdrone.pt",
+  "config": {
+    "dataset_yaml": "/home/cidde/santiago/ads/artifacts_benchmark/compressed_datasets/compressed_val_H.265_CRF_28/data.yaml",
+    "split": "val",
+    "imgsz": 640,
+    "batch_size": 1,
+    "conf": 0.001,
+    "iou": 0.5,
+    "max_det": 300,
+    "device": "cuda:0",
+    "warmup_images": 30,
+    "measure_images": 200,
+    "repetitions": 5,
+    "precision_mode": "fp16"
+  },
+  "compression_summary": {
+    "codec": "H.265",
+    "compression_mode": "CRF",
+    "configured_level": 28,
+    "mean_actual_bitrate_kbps": 7639.328671532846,
+    "total_compressed_size_bytes": 523294014,
+    "num_images": 548
+  },
+  "system": {
+    "timestamp_utc": "2026-06-06T18:33:55.132510+00:00",
+    "hostname": "px2-ThinkStation-PX",
+    "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+    "python_version": "3.13.7",
+    "torch_version": "2.12.0+cu130",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_total_memory_gb": 47.363
+  },
+  "started_at_utc": "2026-06-06T18:33:55.132612+00:00"
+}

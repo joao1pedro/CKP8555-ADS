@@ -1,0 +1,42 @@
+{
+  "run_id": "yolo26x_AV1_Bitrate_150_rep3_415cb563",
+  "model_id": "yolo26x",
+  "display_name": "YOLO26-X",
+  "codec": "AV1",
+  "compression_mode": "Bitrate",
+  "configured_level": 150,
+  "weights": "/home/cidde/santiago/ads/weights/yolo26x_visdrone.pt",
+  "config": {
+    "dataset_yaml": "/home/cidde/santiago/ads/artifacts_benchmark/compressed_datasets/compressed_val_AV1_Bitrate_150/data.yaml",
+    "split": "val",
+    "imgsz": 640,
+    "batch_size": 1,
+    "conf": 0.001,
+    "iou": 0.5,
+    "max_det": 300,
+    "device": "cuda:0",
+    "warmup_images": 30,
+    "measure_images": 200,
+    "repetitions": 5,
+    "precision_mode": "fp16"
+  },
+  "compression_summary": {
+    "codec": "AV1",
+    "compression_mode": "Bitrate",
+    "configured_level": 150,
+    "mean_actual_bitrate_kbps": 2956.4737664233576,
+    "total_compressed_size_bytes": 202518453,
+    "num_images": 548
+  },
+  "system": {
+    "timestamp_utc": "2026-06-06T19:30:04.104706+00:00",
+    "hostname": "px2-ThinkStation-PX",
+    "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+    "python_version": "3.13.7",
+    "torch_version": "2.12.0+cu130",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_total_memory_gb": 47.363
+  },
+  "started_at_utc": "2026-06-06T19:30:04.104815+00:00"
+}
